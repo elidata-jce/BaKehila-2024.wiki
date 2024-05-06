@@ -1,1 +1,1 @@
-### Happy Developing!
+This Wikipedia page will contain all the necessary documentation for our Project, detailing the requirements and specifications essential for its development. Let's enjoy the process of developing!
